@@ -1,0 +1,142 @@
+# ----------------------------
+# Operating system files
+# ----------------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------------
+# Python bytecode and caches
+# ----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# ----------------------------
+# Virtual environments
+# ----------------------------
+.venv/
+venv/
+env/
+ENV/
+
+# ----------------------------
+# Environment and secrets
+# ----------------------------
+.env
+.env.*
+*.env
+*.secret
+secrets.json
+
+# ----------------------------
+# Jupyter Notebook
+# ----------------------------
+.ipynb_checkpoints/
+
+# ----------------------------
+# Testing and coverage
+# ----------------------------
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+hypothesis/
+
+# ----------------------------
+# Build and packaging
+# ----------------------------
+build/
+dist/
+site/
+.eggs/
+*.egg
+*.egg-info/
+pip-wheel-metadata/
+*.whl
+
+# ----------------------------
+# Logs and runtime files
+# ----------------------------
+*.log
+logs/
+*.out
+*.err
+*.pid
+*.pid.lock
+
+# ----------------------------
+# IDE and editor settings
+# ----------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ----------------------------
+# Data files and exports
+# Keep raw challenge data under version control only if intended.
+# Adjust these rules depending on repository policy.
+# ----------------------------
+data/
+datasets/raw/
+datasets/processed/
+datasets/interim/
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+
+# ----------------------------
+# Model artifacts
+# ----------------------------
+models/
+artifacts/
+checkpoints/
+mlruns/
+wandb/
+*.onnx
+*.pt
+*.pth
+*.h5
+*.keras
+*.sav
+*.model
+
+# ----------------------------
+# Reports and generated outputs
+# ----------------------------
+reports/
+figures/
+plots/
+outputs/
+tmp/
+temp/
+
+# ----------------------------
+# Streamlit / app state
+# ----------------------------
+.streamlit/secrets.toml
+
+# ----------------------------
+# Local databases and cache
+# ----------------------------
+*.sqlite
+*.sqlite3
+.cache/
+
+# ----------------------------
+# macOS / misc archives
+# ----------------------------
+*.zip
+*.tar
+*.gz
